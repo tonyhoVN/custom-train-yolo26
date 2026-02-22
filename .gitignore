@@ -1,0 +1,9 @@
+# Keep directories, ignore all generated data artifacts.
+dataset/*
+!dataset/.gitkeep
+
+weight/*
+!weight/.gitkeep
+
+.vscode
+__pycache__
